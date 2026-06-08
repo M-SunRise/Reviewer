@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Palette - Deep Purple/Indigo Gradient -->
+    <color name="primary_start">#667eea</color>
+    <color name="primary_end">#764ba2</color>
+    <color name="primary">#6C63FF</color>
+    <color name="primary_dark">#5A52D5</color>
+    <color name="primary_light">#8B85FF</color>
+    
+    <!-- Secondary Palette - Coral/Pink -->
+    <color name="secondary">#FF6B6B</color>
+    <color name="secondary_dark">#FF5252</color>
+    <color name="secondary_light">#FF8A8A</color>
+    
+    <!-- Accent - Teal -->
+    <color name="accent">#4ECDC4</color>
+    <color name="accent_dark">#3EB8AC</color>
+    
+    <!-- Background Gradient -->
+    <color name="bg_gradient_start">#0F0C29</color>
+    <color name="bg_gradient_mid">#302B63</color>
+    <color name="bg_gradient_end">#24243E</color>
+    
+    <!-- Surface Colors - Glassmorphism -->
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_dim">#F8F9FE</color>
+    <color name="surface_bright">#FFFFFF</color>
+    <color name="surface_container">#F0F1F8</color>
+    <color name="surface_container_high">#E8E9F3</color>
+    
+    <!-- Glass Effect -->
+    <color name="glass_bg">#1AFFFFFF</color>
+    <color name="glass_border">#33FFFFFF</color>
+    <color name="glass_bg_dark">#1A000000</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B8B8D4</color>
+    <color name="text_hint">#7B7B9E</color>
+    <color name="text_dark">#1A1A2E</color>
+    <color name="text_dark_secondary">#4A4A6A</color>
+    
+    <!-- Status Colors -->
+    <color name="success">#4CAF50</color>
+    <color name="warning">#FFC107</color>
+    <color name="error">#FF5252</color>
+    <color name="info">#2196F3</color>
+    
+    <!-- Rating Colors -->
+    <color name="rating_good">#4CAF50</color>
+    <color name="rating_good_bg">#1A4CAF50</color>
+    <color name="rating_neutral">#FFC107</color>
+    <color name="rating_neutral_bg">#1AFFC107</color>
+    <color name="rating_bad">#FF5252</color>
+    <color name="rating_bad_bg">#1AFF5252</color>
+    
+    <!-- Button Colors -->
+    <color name="button_primary_start">#667eea</color>
+    <color name="button_primary_end">#764ba2</color>
+    <color name="button_secondary_bg">#1AFFFFFF</color>
+    
+    <!-- Divider -->
+    <color name="divider">#1AFFFFFF</color>
+    
+    <!-- Ripple -->
+    <color name="ripple_light">#33FFFFFF</color>
+    <color name="ripple_dark">#33000000</color>
+    
+    <!-- Icon -->
+    <color name="icon_tint">#B8B8D4</color>
+    <color name="icon_active">#FFFFFF</color>
+    
+    <!-- Status Bar -->
+    <color name="status_bar">#0F0C29</color>
+    
+    <!-- Navigation Bar -->
+    <color name="nav_bar">#0F0C29</color>
+    
+    <!-- Card -->
+    <color name="card_bg">#1AFFFFFF</color>
+    <color name="card_border">#33FFFFFF</color>
+    
+    <!-- Input Field -->
+    <color name="input_bg">#1AFFFFFF</color>
+    <color name="input_border">#33FFFFFF</color>
+    <color name="input_focus">#667eea</color>
+    
+    <!-- Switch -->
+    <color name="switch_track">#4A4A6A</color>
+    <color name="switch_thumb">#FFFFFF</color>
+    <color name="switch_active">#667eea</color>
+    
+    <!-- Radio Button -->
+    <color name="radio_selected">#667eea</color>
+    <color name="radio_unselected">#4A4A6A</color>
+    
+    <!-- Progress Bar -->
+    <color name="progress_bg">#33FFFFFF</color>
+    <color name="progress_fill">#667eea</color>
+</resources>

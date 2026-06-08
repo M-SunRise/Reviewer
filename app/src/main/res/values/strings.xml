@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">评论生成器</string>
+    <string name="settings">设置</string>
+    
+    <!-- Main Activity -->
+    <string name="input_info">输入信息</string>
+    <string name="hint_shop_name">店铺名称</string>
+    <string name="hint_dishes">菜品名称（逗号分隔）</string>
+    <string name="helper_dishes">多个菜品用逗号或顿号分隔，如：宫保鸡丁,鱼香肉丝</string>
+    <string name="rating_type">评价类型</string>
+    <string name="rating_good">好评</string>
+    <string name="rating_neutral">中评</string>
+    <string name="rating_bad">差评</string>
+    <string name="custom_prompt">自定义提示词</string>
+    <string name="hint_custom_sp">系统提示词</string>
+    <string name="hint_custom_up">用户提示词模板</string>
+    <string name="generate_review">生成评价</string>
+    <string name="generated_review">生成的评价</string>
+    <string name="copy">复制</string>
+    <string name="edit">修改</string>
+    
+    <!-- Settings Activity -->
+    <string name="api_config">API配置</string>
+    <string name="hint_api_token">API Token</string>
+    <string name="hint_api_url">API地址</string>
+    <string name="default_prompt_config">默认提示词配置</string>
+    <string name="hint_default_custom_sp">默认系统提示词</string>
+    <string name="hint_default_custom_up">默认用户提示词模板</string>
+    <string name="helper_custom_sp">系统提示词定义AI的角色和行为方式</string>
+    <string name="helper_custom_up">使用变量：{{ shop_name }}、{{ dishes }}、{{ rating_type }}</string>
+    <string name="save">保存设置</string>
+    
+    <!-- Menu -->
+    <string name="action_settings">设置</string>
+
+    <!-- Screen Recognition -->
+    <string name="accessibility_service_description">用于读取外卖/点评App的评价页面内容，自动识别店铺名和菜品名</string>
+    <string name="screen_capture">从屏幕识别</string>
+    <string name="screenshot_recognize">从截图识别</string>
+    <string name="read_again">重新读取</string>
+    <string name="confirm_and_generate">确认并生成</string>
+    <string name="close">关闭</string>
+    <string name="collapse">收起</string>
+    <string name="floating_window_channel">悬浮窗服务</string>
+    <string name="floating_window_notification">评论生成器悬浮窗运行中</string>
+    <string name="accessibility_not_enabled">需要开启无障碍服务权限</string>
+    <string name="accessibility_not_enabled_detail">请在系统设置中为本应用开启无障碍服务，以读取评价页面内容</string>
+    <string name="overlay_not_enabled">需要开启悬浮窗权限</string>
+    <string name="overlay_not_enabled_detail">请在系统设置中允许本应用显示悬浮窗</string>
+    <string name="go_settings">去设置</string>
+    <string name="cancel">取消</string>
+    <string name="parsing">正在识别…</string>
+    <string name="parse_failed">识别失败，请手动输入</string>
+    <string name="auto_filled">已自动填充，请确认后生成评价</string>
+    <string name="screen_read_hint">悬浮窗已开启，请切换到评价页面后点击悬浮球读取</string>
+</resources>
